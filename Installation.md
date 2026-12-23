@@ -16,6 +16,8 @@ sudo npm i -g @homebridge-plugins/homebridge-printer
 
 If you use the Homebridge UI then a configuration screen will appear after installing the plugin, with a button to find the printers on your network and a button to test the connection - no account or credentials are needed.
 
+Give each printer a different name. Changing a printer's name later makes new tiles in the Home app, and its kWh total starts again.
+
 See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
 
 ## 3. Restart

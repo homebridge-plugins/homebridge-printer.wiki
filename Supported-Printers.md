@@ -11,7 +11,7 @@
 | **Printer Online** switch | On while the printer is switched on and reachable on your network |
 | **Printer Printing** switch | On only while a job is actually printing - not while idle, asleep, switched off, or cleaning its heads |
 | **Printer** sensor | The printing state as a contact sensor, with a fault when the printer is off, stopped or jammed. The Eve app shows its print history. |
-| One **ink tile** per cartridge | The level in %, and a "replace" alert below your low-ink level (10% by default, or the printer's own low mark if higher) |
+| One **ink tile** per cartridge | The level in %, and a "replace" alert at or below your low-ink level (10% by default, or the printer's own low mark if higher) |
 
 - Both switches only report. Tapping one in the Home app puts it back, because a printer can't be switched on or off over the network.
 - They work well as automation triggers, for example "when Printer Printing turns on, turn on the desk lamp".
