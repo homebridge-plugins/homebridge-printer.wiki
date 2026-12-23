@@ -24,7 +24,7 @@ Something else on the machine uses port 8587.
 * The printer and Homebridge must be on the same network - not a guest Wi-Fi.
 * Use the printer's IP address instead.
 
-### The Save Button Is Greyed Out
+### "Printer 1 Has No IP Address or .local Name Yet"
 
 * A printer in the settings has no address. Fill it in, or remove that printer.
 
